@@ -1,7 +1,7 @@
 <h1 align="center">Merhaba, ben Deniz</h1>
 
 <p align="center">
-  <strong>Bilgisayar Mühendisi · Web · Backend · Veri Bilimi</strong>
+  <strong>Bilgisayar Mühendisi · Web · Backend · Veri Bilimi · Yapay Zeka</strong>
 </p>
 
 ---
